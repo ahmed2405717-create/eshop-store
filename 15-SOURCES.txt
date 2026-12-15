@@ -1,0 +1,46 @@
+ESHOP STORE - IMAGE SOURCES
+===========================
+Every photo used in the three screens is an image file in the assets/ folder.
+The same file is placed in the design, so no image is used as a link.
+
+Licence for all photos: Pexels License - free for personal and commercial use,
+no attribution required.  https://www.pexels.com/license/
+
+
+1. assets/hero-collection.jpg
+   Used in:  01-home (hero image, right side)
+   Source:   https://www.pexels.com/photo/set-of-clothes-on-white-fabric-14577586/
+   Photo:    Pegah Sharifi
+
+2. assets/product-tee-white.jpg
+   Used in:  01-home (card 1), 02-products (card 1), 03-cart (item 1)
+   Source:   https://www.pexels.com/photo/a-basic-white-t-shirt-18186106/
+   Photo:    dayong tien
+
+3. assets/product-jeans.jpg
+   Used in:  01-home (card 2), 02-products (card 2), 03-cart (item 2)
+   Source:   https://www.pexels.com/photo/jeans-on-white-background-17630811/
+   Photo:    Dmitriy Steinke
+
+4. assets/product-trousers.jpg
+   Used in:  01-home (card 3), 02-products (card 3)
+   Source:   https://www.pexels.com/photo/beige-high-waisted-cargo-pants-on-white-background-39457708/
+   Photo:    Engin Akyurt
+
+5. assets/product-knit.jpg
+   Used in:  01-home (card 4), 02-products (card 4)
+   Source:   https://www.pexels.com/photo/stack-of-knitted-sweaters-on-white-surface-5704187/
+   Photo:    Anna Khomutova
+
+6. assets/product-sneakers.jpg
+   Used in:  02-products (card 5), 03-cart (item 3)
+   Source:   https://www.pexels.com/photo/photo-of-white-sneakers-6050912/
+   Photo:    Ox Street
+
+7. assets/product-blazer.jpg
+   Used in:  02-products (card 6)
+   Source:   https://www.pexels.com/photo/woman-wearing-beige-suit-on-white-background-9514684/
+   Photo:    Hannah Bickmore
+
+
+Fonts: Inter and Inter Display, Google Fonts, SIL Open Font License.
